@@ -27,7 +27,43 @@ We have many versions of the data logger. They mix and match the following three
 - _Non-TPL Version_
 - _TPL Chip Version_
 
-### Parts 
+### Data Logger Parts 
+
+| Item | Approx $ CAD | Non-TPL Version | TPL Version |
+|-----|-----|-----|-----|
+| Data Logger |
+| Feather M0 | | | |
+| Featherwing | | | |
+| Latching Relay | | | |
+| RTC PCF8523 | | | |
+| CR1220 | | | |
+| Micro SD | | | |
+
+
+
+
+## Sensors
+
+1.  **Hydrometric** (In-stream)
+
+    1.  [Hydros-21](https://www.metergroup.com/en/meter-environment/products/hydros-21-water-level-sensor-conductivity-temperature-depth) (\~900\$CAD) Water level, water temperature, electrical conductivity
+
+    2.  [DFRobot](https://www.dfrobot.com/product-1863.html) (\~50\$CAD) Water level
+
+    3.  [Analite 195](https://www.esonetyellowpages.com/manuals/manual-nep180_series_1254507878.pdf) (\~2500\$CAD) Turbidity
+
+    4.  [DS18B20](https://www.adafruit.com/product/381) (\~10\$CAD) Water temperature
+
+2.  **Hydrometric** (Non-contact)
+
+    1.  [XL-MaxSonar® - WR/WRC MB7052 7m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Water level
+    2.  [HRXL-MaxSonar-WR MB7368 10m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7368-100/10279126) (\~206.08\$CAD) Water level
+
+3.  **Climate** (Temp/RH/Snow)
+
+    1.  [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
+
+    2.  [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
 
 ### Wiring Diagrams
 
