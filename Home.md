@@ -32,7 +32,15 @@ We have many versions of the data logger. They mix and match the following three
 
 3. **RemoteLogger version**: 
 - _Non-TPL Version_
+  - Versatile timing controlled by code
+  - Able to sample exactly on specific intervals, e.g. 10:10:00 AM, 10:20:00 AM, 10:30:00 AM
+  - Uses deep sleep and watchdog timers to manage intervals and resets
+  - Prone to hang ups! 
 - _TPL Chip Version_
+  - Less versatile timing (controlled mechanically using switches) 
+  - Extremely low power consumption between samples! 
+  - Resets logger from scratch at every sample (avoids hang ups) 
+  - Turns back on if battery dies and charges back up.
 
 ### Data Logger Parts 
 
@@ -55,11 +63,11 @@ We have many versions of the data logger. They mix and match the following three
 |TPL 5110|**_No_**|Yes|11$|[Digikey](https://www.digikey.ca/en/products/detail/sparkfun-electronics/PRT-15353/10244128)|Timer that controls power for entire unit|
 |Micro-USB 5-pin|**_No_**|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Required because TPL will be fried if connected to 3V pin and computer is plugged into the MCU|
 |RockBlock 9603|Yes|Yes|405$|[Adafruit](https://www.adafruit.com/product/4521)|
-|Antennae|Optional|Optional|127$|[Digikey](https://www.digikey.ca/en/products/detail/taoglas-limited/IAA-01-121111/2332661)|
-|Metal Plate|Optional|Optional|5$|[Hardware Store](https://www.homedepot.ca/product/paulin-6-x-18-inch-16-gauge-steel-sheet/1000861865?eid=PS_GOOGLE_D25H%20-%20E-Comm_GGL_Shopping_PLA_EN_Hardware_Hardware__PRODUCT_GROUP_pla-1640865175826&gclid=CjwKCAjwt52mBhB5EiwA05YKo3DtEeMO5ZfuEN30yGz32r5iy7peNJhYW1x35Y_PcesGT0Z2AFNZ9xoCLDgQAvD_BwE&gclsrc=aw.ds)|Optional to help boost signal from Antennae, need to cut to fit inside data logger|
-|- Option 1 10 pin picoblade|Yes|Yes|2$|[Adafruit](https://www.adafruit.com/product/4930)[Digikey](https://www.digikey.ca/en/products/detail/molex/0151341000/7928363?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_New%20Customer%20Acquisition&utm_term=&productid=7928363&utm_content=&utm_id=go_cmp-19909744982_adg-_ad-__dev-c_ext-_prd-7928363_sig-Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB&gad_source=1&gclid=Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB)|
-|- Option 2 PN2222|Yes|Yes|0.5$|[Adafruit](https://www.adafruit.com/product/756)|Transistor option for power control|
-|- Option 2 Terminal Block 3P|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/282834-3/1153264)|To connect PN2222|
+|RockBlock Antennae|Optional|Optional|127$|[Digikey](https://www.digikey.ca/en/products/detail/taoglas-limited/IAA-01-121111/2332661)|
+|RockBlock Metal Plate|Optional|Optional|5$|[Hardware Store](https://www.homedepot.ca/product/paulin-6-x-18-inch-16-gauge-steel-sheet/1000861865?eid=PS_GOOGLE_D25H%20-%20E-Comm_GGL_Shopping_PLA_EN_Hardware_Hardware__PRODUCT_GROUP_pla-1640865175826&gclid=CjwKCAjwt52mBhB5EiwA05YKo3DtEeMO5ZfuEN30yGz32r5iy7peNJhYW1x35Y_PcesGT0Z2AFNZ9xoCLDgQAvD_BwE&gclsrc=aw.ds)|Optional to help boost signal from Antennae, need to cut to fit inside data logger|
+|RockBlock - Option 1 10 pin picoblade|Yes|Yes|2$|[Adafruit](https://www.adafruit.com/product/4930)[Digikey](https://www.digikey.ca/en/products/detail/molex/0151341000/7928363?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_New%20Customer%20Acquisition&utm_term=&productid=7928363&utm_content=&utm_id=go_cmp-19909744982_adg-_ad-__dev-c_ext-_prd-7928363_sig-Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB&gad_source=1&gclid=Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB)|
+|RockBlock - Option 2 PN2222|Yes|Yes|0.5$|[Adafruit](https://www.adafruit.com/product/756)|Transistor option for power control|
+|RockBlock - Option 2 Terminal Block 3P|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/te-connectivity-amp-connectors/282834-3/1153264)|To connect PN2222|
 |Case|Yes|Yes|70$|[Digikey](https://www.digikey.ca/en/products/detail/bud-industries/PTQ-11058/13907380)|
 |Cable Gland 3-6.5mm M12|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM12/3904956)|
 |Cable Gland 5-10mm m18|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM18/3904948)|
