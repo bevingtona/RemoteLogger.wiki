@@ -78,6 +78,11 @@ Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edi
 
 - Solder M0
 - Rockblock internal vs External antennae 
+<br>
+<a href ="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5", target = "_blank">
+<img src="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5" width="300"></a><br>
+
+
 - TPL 5110 switches 
 - Charge controller
   - Thermistor: Solder and cut trace
