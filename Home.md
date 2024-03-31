@@ -15,7 +15,6 @@ We have many versions of the data logger. They mix and match the following three
 1. **Telemetry options**: 
 - _No telemetry_
 - _RockBlock 9603 (Iridium)_
-- _M138 (SWARM)_
 - _Particle Boron (LTE)_
 
 2. **Sensors options**: 
@@ -29,18 +28,42 @@ We have many versions of the data logger. They mix and match the following three
 
 ### Data Logger Parts 
 
-| Item | Approx $ CAD | Non-TPL Version | TPL Version |
+|Item|Non-TPL Version|TPL Version|Approx $ CAD|Link|
+|-----|-----|-----|-----|-----|
+|Feather M0|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Featherwing|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Latching Relay|Yes|No|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|RTC PCF8523|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|CR1220|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Micro SD |Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|3.7V LiPo 10,000 mAh|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|LiPo Fire Bag|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|10K Thermistor|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|JST-JST Jumper|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Charge Controller|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Solar Panel|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Solar Panel Cable|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Solar Panel Adapter|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Micro-USB 5-pin|No|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|TPL 5110|No|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|RockBlock 9603|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Antennae|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|- Option 1 10 pin picoblade|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|- Option 2 PN2222|
+|Terminal Block 3P|
+|Metal Plate|
+|Case|
+|Cable Gland 3-6.5mm M12|
+|Cable Gland 5-10mm m18|
+
+|Item|Non-TPL Version|TPL Version|Approx $ CAD|
 |-----|-----|-----|-----|
-| Data Logger |
-| Feather M0 | | | |
-| Featherwing | | | |
-| Latching Relay | | | |
-| RTC PCF8523 | | | |
-| CR1220 | | | |
-| Micro SD | | | |
-
-
-
+|24 AWG Hookup Wire | 
+|Desicants | 
+|Shrink Wrap | 
+|Nylon mounting screws | 
+|Wood to mount boards to | 
+|Cable extension with shield (5 x 24AWG) 1M|
 
 ## Sensors
 
