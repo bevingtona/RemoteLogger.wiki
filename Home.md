@@ -15,7 +15,7 @@ We have many versions of the data logger. They mix and match the following three
 1. **Telemetry options**: 
 - _No telemetry_
 - _RockBlock 9603 (Iridium)_
-- _Particle Boron (LTE)_
+- _Particle Boron (LTE)_ (coming soon)
 
 2. **Sensors options**: 
 - _Hydrometric_ (In-stream)
@@ -74,6 +74,15 @@ We have many versions of the data logger. They mix and match the following three
 
 Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=wiring_diagrams#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1zpojJeBlbEh9h4pzuZQIIECp_Tf073Q2%26export%3Ddownload).
 
+## Assembly
+
+- Solder M0
+- Rockblock internal vs External antennae 
+- TPL 5110 switches 
+- Charge controller
+  - Thermistor: Solder and cut trace
+  - 1A vs 1.5A 
+
 ## Code 
 
 ### Arduino 
@@ -83,8 +92,24 @@ Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edi
 ## Telemetry
 
 ### RockBlock
-### SWARM 
+
+- Error codes 
+  - 0 = ISBD_SUCCESS
+  - 1 = ISBD_ALREADY_AWAKE
+  - 2 = ISBD_SERIAL_FAILURE
+  - 3 = ISBD_PROTOCOL_ERROR
+  - 4 = ISBD_CANCELLED
+  - 5 = ISBD_NO_MODEM_DETECTED
+  - 6 = ISBD_SBDIX_FATAL_ERROR
+  - 7 = ISBD_SENDRECEIVE_TIMEOUT
+  - 8 = ISBD_RX_OVERFLOW
+  - 9 = ISBD_REENTRANT
+  - 10 = ISBD_IS_ASLEEP
+  - 11 = ISBD_NO_SLEEP_PIN
+
 ### Particle Boron 
+
+- Coming soon
 
 ## Server and Database
 
