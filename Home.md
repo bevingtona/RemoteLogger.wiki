@@ -72,7 +72,7 @@ We have many versions of the data logger. They mix and match the following three
 
 ## Wiring Diagrams
 
-Static link [here](https://drive.google.com/file/d/1zpojJeBlbEh9h4pzuZQIIECp_Tf073Q2/view?usp=sharing).
+Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edit=_blank&layers=1&nav=1&title=wiring_diagrams#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1zpojJeBlbEh9h4pzuZQIIECp_Tf073Q2%26export%3Ddownload).
 
 ## Code 
 
