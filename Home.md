@@ -18,10 +18,17 @@ We have many versions of the data logger. They mix and match the following three
 - _Particle Boron (LTE)_
 
 2. **Sensors options**: 
-- _Hydros-21_
-- _OTT-PLS 500_
-- _MaxBotix Ultrasonic_
-- ... 
+- _Hydrometric_ (In-stream)
+  - [Hydros-21](https://www.metergroup.com/en/meter-environment/products/hydros-21-water-level-sensor-conductivity-temperature-depth) (\~900\$CAD) Water level, water temperature, electrical conductivity
+  - [DFRobot](https://www.dfrobot.com/product-1863.html) (\~50\$CAD) Water level
+  - [Analite 195](https://www.esonetyellowpages.com/manuals/manual-nep180_series_1254507878.pdf) (\~2500\$CAD) Turbidity
+  - [DS18B20](https://www.adafruit.com/product/381) (\~10\$CAD) Water temperature
+- _Hydrometric_ (Non-contact)
+  - [XL-MaxSonar® - WR/WRC MB7052 7m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Water level
+  - [HRXL-MaxSonar-WR MB7368 10m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7368-100/10279126) (\~206.08\$CAD) Water level
+- _Climate_ (Temp/RH/Snow)
+  - [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
+  - [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
 
 3. **RemoteLogger version**: 
 - _Non-TPL Version_
@@ -56,40 +63,14 @@ We have many versions of the data logger. They mix and match the following three
 |Case|Yes|Yes|70$|[Digikey](https://www.digikey.ca/en/products/detail/bud-industries/PTQ-11058/13907380)|
 |Cable Gland 3-6.5mm M12|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM12/3904956)|
 |Cable Gland 5-10mm m18|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM18/3904948)|
+|Bulk 24 AWG Hookup Wire|Yes|Yes|$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3174/6198257)|
+|Bulk Desicants|Yes|Yes|$|[Amazon](https://www.amazon.ca/Dry-Premium-Packets-Desiccants-Dehumidifier/dp/B00VJ02VMK/ref=sxts_rp_s_1_0?content-id=amzn1.sym.852cfc8b-1c03-4e66-a255-23c00e9b0072%3Aamzn1.sym.852cfc8b-1c03-4e66-a255-23c00e9b0072&cv_ct_cx=desiccants&hvadid=249751390777&hvdev=c&hvlocphy=9001480&hvnetw=g&hvqmt=e&hvrand=17567589881241820109&hvtargid=kwd-324000731735&hydadcr=20848_10090735&keywords=desiccants&pd_rd_i=B00VJ02VMK&pd_rd_r=39c2c56a-01bd-4f72-bb7d-82119c257a2a&pd_rd_w=Yz2w3&pd_rd_wg=4lUgM&pf_rd_p=852cfc8b-1c03-4e66-a255-23c00e9b0072&pf_rd_r=Z9N6WBCQEEKBS6K19JR7&qid=1690871226&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-f0029781-b79b-4b60-9cb0-eeda4dea34d6)|
+|Bulk Shrink Wrap|Yes|Yes|$|[Amazon](https://www.amazon.ca/xrime-850pcs-Shrink-Tubing-Assortment/dp/B07MJLJKVC/ref=asc_df_B07MJLJKVC/?tag=googleshopc0c-20&linkCode=df0&hvadid=292944236606&hvpos=&hvnetw=g&hvrand=3385782868889843414&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9001480&hvtargid=pla-646785267770&psc=1)|
+|Nylon mounting screws|Yes|Yes|$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3299/6596885)|
+|Wood to mount boards to|Yes|Yes|$|[Home depot](https://www.homedepot.ca/product/alexandria-moulding-1-8-inch-x-48-inch-x-48-inch-hardboard-panel/1000132235?rrec=true)|
+|Cable extension with shield (5 x 24AWG) 1M|Optional|Optional|$|[Digikey](https://www.digikey.ca/en/products/detail/tensility-international-corp/30-01043/9607986)|
 
-|Item|Non-TPL Version|TPL Version|Approx $ CAD|
-|-----|-----|-----|-----|
-|24 AWG Hookup Wire | 
-|Desicants | 
-|Shrink Wrap | 
-|Nylon mounting screws | 
-|Wood to mount boards to | 
-|Cable extension with shield (5 x 24AWG) 1M|
-
-## Sensors
-
-1.  **Hydrometric** (In-stream)
-
-    1.  [Hydros-21](https://www.metergroup.com/en/meter-environment/products/hydros-21-water-level-sensor-conductivity-temperature-depth) (\~900\$CAD) Water level, water temperature, electrical conductivity
-
-    2.  [DFRobot](https://www.dfrobot.com/product-1863.html) (\~50\$CAD) Water level
-
-    3.  [Analite 195](https://www.esonetyellowpages.com/manuals/manual-nep180_series_1254507878.pdf) (\~2500\$CAD) Turbidity
-
-    4.  [DS18B20](https://www.adafruit.com/product/381) (\~10\$CAD) Water temperature
-
-2.  **Hydrometric** (Non-contact)
-
-    1.  [XL-MaxSonar® - WR/WRC MB7052 7m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Water level
-    2.  [HRXL-MaxSonar-WR MB7368 10m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7368-100/10279126) (\~206.08\$CAD) Water level
-
-3.  **Climate** (Temp/RH/Snow)
-
-    1.  [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
-
-    2.  [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
-
-### Wiring Diagrams
+## Wiring Diagrams
 
 ## Code 
 
