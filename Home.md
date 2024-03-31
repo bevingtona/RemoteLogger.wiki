@@ -21,6 +21,7 @@ We have many versions of the data logger. They mix and match the following three
 - _Hydros-21_
 - _OTT-PLS 500_
 - _MaxBotix Ultrasonic_
+- ... 
 
 3. **RemoteLogger version**: 
 - _Non-TPL Version_
@@ -30,31 +31,57 @@ We have many versions of the data logger. They mix and match the following three
 
 |Item|Non-TPL|TPL|$CAD|Link|Comment|
 |-----|-----|-----|-----|-----|-----|
-|Feather M0|Yes|Yes|29$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Micro controller unit|
-|Featherwing|Yes|Yes|22$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2926/5959339)|Screw terminals for Feather M0|
-|Latching Relay|Yes|**_No_**|12$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2923/5979892)|
-|RTC PCF8523|Yes|Yes|10$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3295/6238007)|
-|CR1220 3V|Yes|Yes|1$|[Amazon](https://www.amazon.ca/CR1220-ECR1220-Lithium-Cell-Batteries/dp/B07542B14R/ref=sr_1_1_sspa?crid=2LFB4XHHCVEET&keywords=cr1220&qid=1690869545&s=electronics&sprefix=cr1220%2Celectronics%2C139&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)|
-|Micro SD|Yes|Yes|5$|[Amazon](https://www.amazon.ca/Gigastone-32GB-U1-C10-Nintendo/dp/B07N73LB4T/ref=sr_1_1_sspa?crid=OR5WU7OB0YQC&dib=eyJ2IjoiMSJ9.YE8rUl2PAHY_hbGbYGvCiHy1-rr7TCjoVJmwH2jJoBq9L8hV1dNhDt82vhtc-FxmrXj3Fs3MlSvhxQ7JgMhEiCPICwdlnEo4-A2tsT7Tn76TORqLpU-g1NNRagnjp278_wtDeCm-NqrmOJI3rqSrw-s6zMvT0Q_2ksPST7OrrKKm6nibp8GcxWOHhSJAnnBwSqBL6dpS0Hwa3qXH1WNGypwxMOYXJAoRgH-EFTp6rrdP2H8BL8XAj5x8oKPD-3BUBlr9WnAK3VGXutV2UNB272_wnlOgo91pvw-lMuV8gNE.B99uprbpZtHUA-Jr69d55HBHI2rhod6GwS-8VlnZERQ&dib_tag=se&keywords=Micro%2BSD&qid=1711866902&s=electronics&sprefix=micro%2Bsd%2B%2Celectronics%2C147&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)|
-|3.7V LiPo 10,000 mAh|Yes|Yes|30$|[Adafruit](https://www.adafruit.com/product/5035)|
-|LiPo Fire Bag|Yes|Yes|15$|[Amazon](https://www.amazon.ca/gp/product/B08KW2TL5G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|
-|10K Thermistor|Yes|Yes|4$|[Adafruit](https://www.adafruit.com/product/372)|
-|JST-JST Jumper|Yes|Yes|2$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4714/13175532)|
+
+|Feather M0|Yes|Yes|29$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Micro controller unit|
+
+|Featherwing|Yes|Yes|22$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2926/5959339)|Screw terminals for Feather M0|
+
+|Latching Relay|Yes|**_No_**|12$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2923/5979892)|Useful for disconnecting sensors from power source|
+
+|RTC PCF8523|Yes|Yes|10$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/3295/6238007)|Clock|
+
+|CR1220 3V|Yes|Yes|1$|
+[Amazon](https://www.amazon.ca/CR1220-ECR1220-Lithium-Cell-Batteries/dp/B07542B14R/ref=sr_1_1_sspa?crid=2LFB4XHHCVEET&keywords=cr1220&qid=1690869545&s=electronics&sprefix=cr1220%2Celectronics%2C139&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)|Clock battery|
+
+|Micro SD|Yes|Yes|5$|
+[Amazon](https://www.amazon.ca/Gigastone-32GB-U1-C10-Nintendo/dp/B07N73LB4T/ref=sr_1_1_sspa?crid=OR5WU7OB0YQC&dib=eyJ2IjoiMSJ9.YE8rUl2PAHY_hbGbYGvCiHy1-rr7TCjoVJmwH2jJoBq9L8hV1dNhDt82vhtc-FxmrXj3Fs3MlSvhxQ7JgMhEiCPICwdlnEo4-A2tsT7Tn76TORqLpU-g1NNRagnjp278_wtDeCm-NqrmOJI3rqSrw-s6zMvT0Q_2ksPST7OrrKKm6nibp8GcxWOHhSJAnnBwSqBL6dpS0Hwa3qXH1WNGypwxMOYXJAoRgH-EFTp6rrdP2H8BL8XAj5x8oKPD-3BUBlr9WnAK3VGXutV2UNB272_wnlOgo91pvw-lMuV8gNE.B99uprbpZtHUA-Jr69d55HBHI2rhod6GwS-8VlnZERQ&dib_tag=se&keywords=Micro%2BSD&qid=1711866902&s=electronics&sprefix=micro%2Bsd%2B%2Celectronics%2C147&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)|>8GB|
+
+|3.7V LiPo 10,000 mAh|Yes|Yes|30$|[Adafruit](https://www.adafruit.com/product/5035)|High capacity battery with JST connection|
+
+|LiPo Fire Bag|Yes|Yes|15$|[Amazon](https://www.amazon.ca/gp/product/B08KW2TL5G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|Fire proof bag for lipo|
+
 |Charge Controller|Yes|Yes|15$|[Adafruit](https://www.adafruit.com/product/4755)|For lithium battery|
-|Solar Panel|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|There are a lot of options for panels|
-|Solar Panel Cable|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
-|Solar Panel Adapter|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+
+|10K Thermistor|Yes|Yes|4$|
+[Adafruit](https://www.adafruit.com/product/372)|Used by charge controller to limit charging in very hot or cold temps|
+
+|JST-JST Jumper|Yes|Yes|2$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4714/13175532)|Easy connection between charge controller and TPL 5110 or Feather M0|
+
+|Solar Panel|Yes|Yes|120$|
+[Mouser](https://www.mouser.ca/ProductDetail/Adafruit/5369?qs=T%252BzbugeAwjg4nsLAmEGA1A%3D%3D)|There are a lot of options for panels|
+
+|Solar Panel Cable|Yes|Yes|6$|
+[Digikey](https://www.digikey.ca/en/products/detail/tensility-international-corp/CA-2216/1129479)|
+
+|Solar Panel Adapter|Yes|Yes|30$|
+[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+
 |TPL 5110|**_No_**|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Timer that controls power for entire unit|
 |Micro-USB 5-pin|**_No_**|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Required because TPL will be fried if connected to 3V pin and computer is plugged into the MCU|
 |RockBlock 9603|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
-|Antennae|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Antennae|Optional|Optional|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
+|Metal Plate|Optional|Optional|5$|[Hardware Store](https://www.homedepot.ca/product/paulin-6-x-18-inch-16-gauge-steel-sheet/1000861865?eid=PS_GOOGLE_D25H%20-%20E-Comm_GGL_Shopping_PLA_EN_Hardware_Hardware__PRODUCT_GROUP_pla-1640865175826&gclid=CjwKCAjwt52mBhB5EiwA05YKo3DtEeMO5ZfuEN30yGz32r5iy7peNJhYW1x35Y_PcesGT0Z2AFNZ9xoCLDgQAvD_BwE&gclsrc=aw.ds)|Optional to help boost signal from Antennae, need to cut to fit inside data logger|
 |- Option 1 10 pin picoblade|Yes|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|
-|- Option 2 PN2222|
-|Terminal Block 3P|
-|Metal Plate|
-|Case|
-|Cable Gland 3-6.5mm M12|
-|Cable Gland 5-10mm m18|
+|- Option 2 PN2222|Yes|Yes|30$|[Digikey]()|
+|- Option 2 Terminal Block 3P|Yes|Yes|30$|[Digikey]()|
+|Case|Yes|Yes|70$|[Digikey](https://www.digikey.ca/en/products/detail/bud-industries/PTQ-11058/13907380)|
+|Cable Gland 3-6.5mm M12|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM12/3904956)|
+|Cable Gland 5-10mm m18|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/amphenol-industrial-operations/AIO-CSM18/3904948)|
 
 |Item|Non-TPL Version|TPL Version|Approx $ CAD|
 |-----|-----|-----|-----|
