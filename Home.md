@@ -4,43 +4,42 @@ Welcome to the RemoteLogger wiki!
 
 RemoteLogger was borne out of a need for a low cost data logger with satellite telemetry capabilities for environmental monitoring in Northern British Columbia. We have had many prototypes, each with pros and cons. Our team consists of hydrologists and geographers, not electrical engineers or software developpers. The project is a working prototype and seeks to become scallable with custom chip printing and simplified designs in the future.
 
-## Build 
+# Build a RemoteLogger
 
-To build a remote logger, you will need to source multiple off-the-shelf components from websites like Digikey or Mouser, then solder and assemble the loggers following our wiring diagrams, and decide on where the data will be sent and how it will be presented. There are currently a few different version of the data logger, each with their pros and cons and individual parts lists. 
+To build a RemoteLogger, you will need to source multiple off-the-shelf components from websites like Digikey or Mouser, then solder and assemble the loggers following our wiring diagrams, and decide on where the data will be sent and how it will be presented. There are currently a few different version of the data logger, each with their pros and cons and individual parts lists. 
 
-### Versions
+## Versions
 
 We have many versions of the data logger. They mix and match the following three options: 
 
-1. **Telemetry options**: 
-- _No telemetry_
-- _RockBlock 9603 (Iridium)_
-- _Particle Boron (LTE)_ (coming soon)
-
-2. **Sensors options**: 
-- _Hydrometric_ (In-stream)
-  - [Hydros-21](https://www.metergroup.com/en/meter-environment/products/hydros-21-water-level-sensor-conductivity-temperature-depth) (\~900\$CAD) Water level, water temperature, electrical conductivity
-  - [DFRobot](https://www.dfrobot.com/product-1863.html) (\~50\$CAD) Water level
-  - [Analite 195](https://www.esonetyellowpages.com/manuals/manual-nep180_series_1254507878.pdf) (\~2500\$CAD) Turbidity
-  - [DS18B20](https://www.adafruit.com/product/381) (\~10\$CAD) Water temperature
-- _Hydrometric_ (Non-contact)
-  - [XL-MaxSonar® - WR/WRC MB7052 7m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Water level
-  - [HRXL-MaxSonar-WR MB7368 10m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7368-100/10279126) (\~206.08\$CAD) Water level
-- _Climate_ (Temp/RH/Snow)
-  - [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
-  - [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
-
-3. **RemoteLogger version**: 
-- _Non-TPL Version_
-  - Versatile timing controlled by code
-  - Able to sample exactly on specific intervals, e.g. 10:10:00 AM, 10:20:00 AM, 10:30:00 AM
-  - Uses deep sleep and watchdog timers to manage intervals and resets
-  - Prone to hang ups! 
-- _TPL Chip Version_
-  - Less versatile timing (controlled mechanically using switches) 
-  - Extremely low power consumption between samples! 
-  - Resets logger from scratch at every sample (avoids hang ups) 
-  - Turns back on if battery dies and charges back up.
+1. **RemoteLogger version**: 
+  - _Non-TPL Version_
+    - Versatile timing controlled by code
+    - Able to sample exactly on specific intervals, e.g. 10:10:00 AM, 10:20:00 AM, 10:30:00 AM
+    - Uses deep sleep and watchdog timers to manage intervals and resets
+    - Prone to hang ups! 
+  - _TPL Chip Version_
+    - Less versatile timing (controlled mechanically using switches) 
+    - Extremely low power consumption between samples! 
+    - Resets logger from scratch at every sample (avoids hang ups) 
+    - Turns back on if battery dies and charges back up.
+2. **Telemetry options**: 
+  - _No telemetry_
+  - _RockBlock 9603 (Iridium)_
+  - _Particle Boron (LTE)_ (coming soon)
+3. **Sensors options**: 
+  - _Hydrometric_ (In-stream)
+    - [Hydros-21](https://www.metergroup.com/en/meter-environment/products/hydros-21-water-level-sensor-conductivity-temperature-depth) (\~900\$CAD) Water level, water temperature, electrical conductivity
+    - [OTT-PLS 500](https://www.ott.com/products/water-level-1/ott-pls-500-pressure-level-sensor-2494/) (\~2900\$CAD) Water level, water temperature
+    - [DFRobot](https://www.dfrobot.com/product-1863.html) (\~50\$CAD) Water level
+    - [Analite 195](https://www.esonetyellowpages.com/manuals/manual-nep180_series_1254507878.pdf) (\~2500\$CAD) Turbidity
+    - [DS18B20](https://www.adafruit.com/product/381) (\~10\$CAD) Water temperature
+  - _Hydrometric_ (Non-contact)
+    - [XL-MaxSonar® - WR/WRC MB7052 7m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Water level
+    - [HRXL-MaxSonar-WR MB7368 10m](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7368-100/10279126) (\~206.08\$CAD) Water level
+  - _Climate_ (Temp/RH/Snow)
+    - [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
+    - [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
 
 ### Data Logger Parts 
 
