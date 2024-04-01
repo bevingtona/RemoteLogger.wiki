@@ -1,6 +1,6 @@
 Welcome to the RemoteLogger wiki!
 
-## Project Overview 
+# Project Overview 
 
 RemoteLogger was borne out of a need for a low cost data logger with satellite telemetry capabilities for environmental monitoring in Northern British Columbia. We have had many prototypes, each with pros and cons. Our team consists of hydrologists and geographers, not electrical engineers or software developpers. The project is a working prototype and seeks to become scallable with custom chip printing and simplified designs in the future.
 
