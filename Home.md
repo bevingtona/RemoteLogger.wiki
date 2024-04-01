@@ -41,7 +41,7 @@ We have many versions of the data logger. They mix and match the following three
     - [SHT-30](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4099/10230011) (\~40\$CAD) Temp/RH
     - [MaxBotix 7052](https://www.digikey.ca/en/products/detail/maxbotix-inc/MB7052-100/7896790) (\~170\$CAD) Snow depth
 
-### Data Logger Parts 
+## Parts List
 
 |Item|Non-TPL|TPL|$CAD|Link|Comment|
 |-----|-----|-----|-----|-----|-----|
@@ -83,17 +83,19 @@ Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edi
 
 ## Assembly
 
-- Solder M0
-- Rockblock internal vs External antennae 
-<br>
-<a href ="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5", target = "_blank">
-<img src="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5" width="300"></a><br>
-
-
-- TPL 5110 switches 
-- Charge controller
-  - Thermistor: Solder and cut trace
-  - 1A vs 1.5A 
+  - Order equipment
+  - Set-up work station
+  - Solder components that require it
+  - Assemble using wiring diagram
+  - Ensure RockBlock is wired for the internal (SMA) or external (Patch) antennae 
+    <p align="center"><br><a href ="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5", target = "_blank">
+    <img src="https://github.com/bevingtona/RemoteLogger/assets/9651129/11a9c7a0-b8e8-4031-b1a9-6ca9b9f9a6d5" width="300"></a><br></p>
+  - [TPL 5110](https://learn.sparkfun.com/tutorials/tpl5110-nano-power-timer-hookup-guide) switches - Set timer at 15 min (D+E)
+    <p align="center"><br><a href ="https://github.com/bevingtona/RemoteLogger/assets/9651129/33891c1f-7433-4546-b77f-0f164ce9344c", target = "_blank">
+    <img src="https://github.com/bevingtona/RemoteLogger/assets/9651129/33891c1f-7433-4546-b77f-0f164ce9344c" width="300"></a><br></p>
+  - Charge controller
+    - Thermistor: Solder and cut trace
+    - 1A vs 1.5A 
 
 ## Code 
 
@@ -134,18 +136,6 @@ Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edi
 ### R Shiny 
 
 
-
-
-
-# How-to build
-
-1.  Order equipment
-
-2.  Set-up work station
-
-3.  Solder components that require it
-
-4.  Assemble using wiring diagram
 
 -   RockBlock 9603: Two LEDs to indicate power status. The Red LED indicates the presence of a DC power supply. The Green LED indicates that the super capacitor has sufficient charge to switch on the Iridium module, and successfully transmit. If the Green LED is flashing, this can indicate the modem is drawing too much current from the supply. Try connecting the unit to another supply ie a USB power supply instead of a computer. If it is still flashing, this can indicate a faulty modem or cable. [Wiring](https://docs.rockblock.rock7.com/docs/connectors) External Patch antenna J3 connector [See here](https://docs.rockblock.rock7.com/docs/switching-rockblock-9603-antenna-mode) // #define ISBD_SUCCESS             0 // #define ISBD_ALREADY_AWAKE       1 // #define ISBD_SERIAL_FAILURE      2 // #define ISBD_PROTOCOL_ERROR      3 // #define ISBD_CANCELLED           4 // #define ISBD_NO_MODEM_DETECTED   5 // #define ISBD_SBDIX_FATAL_ERROR   6 // #define ISBD_SENDRECEIVE_TIMEOUT 7 // #define ISBD_RX_OVERFLOW         8 // #define ISBD_REENTRANT           9 // #define ISBD_IS_ASLEEP           10 // #define ISBD_NO_SLEEP_PIN        11
 
