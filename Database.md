@@ -31,3 +31,10 @@ List tables with details:
 \d+ table_name
 ```
 
+Replace values: 
+```
+UPDATE app_schema.stage_mm 
+  SET stage_mm = NULL
+  WHERE site_id = 1 AND stage_mm > 2000;
+```
+
