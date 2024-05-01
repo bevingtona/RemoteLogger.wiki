@@ -97,6 +97,9 @@ Static link [here](https://viewer.diagrams.net/?tags=%7B%7D&highlight=0000ff&edi
 # Code 
 
 ## Arduino 
+
+Since we use the Adafruit M0, follow https://learn.adafruit.com/adafruit-feather-m0-basic-proto/setup
+
 ## Libraries
 ## Pushing Code 
 ## RockBlock
