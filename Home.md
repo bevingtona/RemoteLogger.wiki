@@ -58,7 +58,7 @@ We have many versions of the data logger. They mix and match the following three
 |JST-JST Jumper|Yes|Yes|2$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4714/13175532)|Easy connection between charge controller and TPL 5110 or Feather M0|
 |Solar Panel|Yes|Yes|120$|[Mouser](https://www.mouser.ca/ProductDetail/Adafruit/5369?qs=T%252BzbugeAwjg4nsLAmEGA1A%3D%3D)|There are a lot of options for panels|
 |Solar Panel Cable|Yes|Yes|6$|[Digikey](https://www.digikey.ca/en/products/detail/tensility-international-corp/CA-2216/1129479)|
-|Solar Panel Adapter|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2788/7244959)|
+|Solar Panel Adapter|Yes|Yes|3$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4287/10287032)|
 |TPL 5110|**_No_**|Yes|11$|[Digikey](https://www.digikey.ca/en/products/detail/sparkfun-electronics/PRT-15353/10244128)|Timer that controls power for entire unit|
 |Micro-USB 5-pin|**_No_**|Yes|30$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/2796/5804105)|Required because TPL will be fried if connected to 3V pin and computer is plugged into the MCU|
 |RockBlock 9603|Yes|Yes|405$|[Adafruit](https://www.adafruit.com/product/4521)|
