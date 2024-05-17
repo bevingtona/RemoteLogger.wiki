@@ -52,9 +52,9 @@ We have many versions of the data logger. They mix and match the following three
 |CR1220 3V|Yes|Yes|1$|[Amazon](https://www.amazon.ca/CR1220-ECR1220-Lithium-Cell-Batteries/dp/B07542B14R/ref=sr_1_1_sspa?crid=2LFB4XHHCVEET&keywords=cr1220&qid=1690869545&s=electronics&sprefix=cr1220%2Celectronics%2C139&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)|Clock battery|
 |Micro SD|Yes|Yes|5$|[Amazon](https://www.amazon.ca/Gigastone-32GB-U1-C10-Nintendo/dp/B07N73LB4T/ref=sr_1_1_sspa?crid=OR5WU7OB0YQC&dib=eyJ2IjoiMSJ9.YE8rUl2PAHY_hbGbYGvCiHy1-rr7TCjoVJmwH2jJoBq9L8hV1dNhDt82vhtc-FxmrXj3Fs3MlSvhxQ7JgMhEiCPICwdlnEo4-A2tsT7Tn76TORqLpU-g1NNRagnjp278_wtDeCm-NqrmOJI3rqSrw-s6zMvT0Q_2ksPST7OrrKKm6nibp8GcxWOHhSJAnnBwSqBL6dpS0Hwa3qXH1WNGypwxMOYXJAoRgH-EFTp6rrdP2H8BL8XAj5x8oKPD-3BUBlr9WnAK3VGXutV2UNB272_wnlOgo91pvw-lMuV8gNE.B99uprbpZtHUA-Jr69d55HBHI2rhod6GwS-8VlnZERQ&dib_tag=se&keywords=Micro%2BSD&qid=1711866902&s=electronics&sprefix=micro%2Bsd%2B%2Celectronics%2C147&sr=1-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)|>8GB|
 |3.7V LiPo 10,000 mAh|Yes|Yes|30$|[Adafruit](https://www.adafruit.com/product/5035)|High capacity battery with JST connection|
-|LiPo Fire Bag|Yes|Yes|15$|[Amazon](https://www.amazon.ca/gp/product/B08KW2TL5G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|Fire proof bag for lipo|
+|LiPo Fire Bag (optional)|Yes|Yes|15$|[Amazon](https://www.amazon.ca/gp/product/B08KW2TL5G/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)|Fire proof bag for lipo|
 |Charge Controller|Yes|Yes|15$|[Adafruit](https://www.adafruit.com/product/4755)|For lithium battery|
-|10K Thermistor|Yes|Yes|4$|[Adafruit](https://www.adafruit.com/product/372)|Used by charge controller to limit charging in very hot or cold temps|
+|10K Thermistor (optional)|Yes|Yes|4$|[Adafruit](https://www.adafruit.com/product/372)|Used by charge controller to limit charging in very hot or cold temps|
 |JST-JST Jumper|Yes|Yes|2$|[Digikey](https://www.digikey.ca/en/products/detail/adafruit-industries-llc/4714/13175532)|Easy connection between charge controller and TPL 5110 or Feather M0|
 |Solar Panel|Yes|Yes|120$|[Mouser](https://www.mouser.ca/ProductDetail/Adafruit/5369?qs=T%252BzbugeAwjg4nsLAmEGA1A%3D%3D)|There are a lot of options for panels|
 |Solar Panel Cable|Yes|Yes|6$|[Digikey](https://www.digikey.ca/en/products/detail/tensility-international-corp/CA-2216/1129479)|
