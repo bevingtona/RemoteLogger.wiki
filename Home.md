@@ -63,7 +63,7 @@ We have many versions of the data logger. They mix and match the following three
 |RockBlock Antennae|Optional|127$|[Digikey](https://www.digikey.ca/en/products/detail/taoglas-limited/IAA-01-121111/2332661)|
 |RockBlock Metal Plate|Optional|5$|[Hardware Store](https://www.homedepot.ca/product/paulin-6-x-18-inch-16-gauge-steel-sheet/1000861865?eid=PS_GOOGLE_D25H%20-%20E-Comm_GGL_Shopping_PLA_EN_Hardware_Hardware__PRODUCT_GROUP_pla-1640865175826&gclid=CjwKCAjwt52mBhB5EiwA05YKo3DtEeMO5ZfuEN30yGz32r5iy7peNJhYW1x35Y_PcesGT0Z2AFNZ9xoCLDgQAvD_BwE&gclsrc=aw.ds)|Optional to help boost signal from Antennae, need to cut to fit inside data logger|
 |RockBlock - Option 1 10 pin picoblade|1|2$|[Adafruit](https://www.adafruit.com/product/4930)[Digikey](https://www.digikey.ca/en/products/detail/molex/0151341000/7928363?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_New%20Customer%20Acquisition&utm_term=&productid=7928363&utm_content=&utm_id=go_cmp-19909744982_adg-_ad-__dev-c_ext-_prd-7928363_sig-Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB&gad_source=1&gclid=Cj0KCQjwk6SwBhDPARIsAJ59GweKLJW5lhhzg4ux4uJ_CZmlxxRHTKdTrsl5-Ldmuvf0sNaVkypmRZgaAqd8EALw_wcB)|
-|Case|1|70$|[Digikey](https://www.digikey.ca/en/products/detail/bud-industries/PTQ-11058/13907380)|
+|Case|1|70$|[Digikey](https://www.digikey.ca/en/products/detail/bud-industries/PTQ-11058/13907380)|Note iridium messages don't travel through metal.|
 |Cable Gland 6-12mm PG13.5|2|5$|[Digikey](https://www.digikey.ca/en/products/detail/alpha-wire/PPC13-BK080/8552684)|
 
 ## Other supplies: 
